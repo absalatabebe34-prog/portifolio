@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #f5f5f5;
+    color: #333;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background: #111;
+    padding: 15px 40px;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+.logo{
+    color: #fff;
+    font-size: 24px;
+}
+
+nav a{
+    margin-left: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover{
+    color: #00b7ff;
+}
+
+.home{
+    height: 1000px;
+    background: linear-gradient(#00000088, #00000088), url('https://images.unsplash.com/photo-1537432376769-00a5f4b6b36d') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding-top: 70px;
+}
+
+.home-content h1{
+    font-size: 45px;
+}
+
+.home-content span{
+    color: #00b7ff;
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background: #00b7ff;
+    color: white;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about, .skills, .contact{
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.skills .skill-box{
+    max-width: 600px;
+    margin: auto;
+}
+
+.skill{
+    margin-bottom: 20px;
+}
+
+.bar{
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+}
+
+.progress{
+    height: 10px;
+    border-radius: 5px;
+}
+.css{ width: 90%; background: #2196f3; }
+.html{ width: 95%; background: #ff5722; }
+.painter{ width: 90%; background: #13ee5581; }
+.Database{ width: 95%; background: #b1fa07b7; }
+.SQL{ width: 80%; background: #cb04e6c2; }
+.projects .project-box{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project{
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #00000022;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #fff;
+}
